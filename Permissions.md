@@ -1,0 +1,2 @@
+By default, all users can view their own graph, but in order to view others' graphs and the summary information the "View other peoples twgraph reports" permission must be set. Managers get this capability, but teachers do not by default. If your context would allow teachers to view other course's grades, then you can allow this permission for Teacher or Course Creator.
+<img width="804" height="119" alt="image" src="https://github.com/user-attachments/assets/9b4b8ecb-ed13-4eb1-a5cc-ee190168c5f7" />
