@@ -6,3 +6,5 @@ This is the documentation for the TWGraph Moodle Plugin: https://marketplace.moo
 * [[Configuration]]
 * [[Permissions]]
 * [[Usage]]
+
+Bug Tracker / Issues is here: https://github.com/tw-droid/TWGraph_Moodle_Issues/issues
