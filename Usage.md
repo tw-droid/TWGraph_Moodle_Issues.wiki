@@ -3,4 +3,6 @@ This is searchable and sortable. The default sorting is by difference, which sta
 
 Click on a Student name to view their TWGraph.
  
-<img width="2001" height="668" alt="image" src="https://github.com/user-attachments/assets/311fd569-d9ea-4802-844d-390f3b2de891" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/311fd569-d9ea-4802-844d-390f3b2de891" />
+
+<img width="778" height="506" alt="image" src="https://github.com/user-attachments/assets/64378eb7-8418-4921-b202-afdbea43cd58" />
